@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco Coleta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>♻️ Eco Coleta</h1>
+  </header>
+
+  <main>
+    <section class="filter-section">
+      <h2>Filtre por tipo de material:</h2>
+      <select id="material-select">
+        <option value="">Todos</option>
+        <option value="plastico">Plástico</option>
+        <option value="papel">Papel</option>
+        <option value="metal">Metal</option>
+      </select>
+    </section>
+
+    <section class="map-section">
+      <h2>Pontos de Coleta</h2>
+      <div id="map">
+        <p>Mapa com pontos de coleta (simulado)</p>
+      </div>
+      <ul id="collection-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
